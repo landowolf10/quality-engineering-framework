@@ -12,6 +12,8 @@
     "test": "playwright test",
     "test:ui": "playwright test tests/ui",
     "test:api": "playwright test tests/api",
+    "test:api:local": "playwright test --project=api-local",
+    "test:api:external": "playwright test --project=api-external",
     "test:smoke": "playwright test --grep @smoke",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",

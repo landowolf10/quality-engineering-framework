@@ -1,7 +1,6 @@
 import { Ajv } from "ajv";
-import { expect, test } from "../../../src/fixtures/api.fixture.js";
-
-import { userSchema, usersSchema } from "./schemas/user.schema.js";
+import { expect, test } from "../../../../src/fixtures/api.fixture.js";
+import { userSchema, usersSchema } from "../../contracts/schemas/user.schema.js";
 
 const ajv = new Ajv({ allErrors: true });
 

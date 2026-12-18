@@ -1,5 +1,5 @@
-import { expect, test } from "../../src/fixtures/api.fixture.js";
-import type { UserPayload } from "../../src/api/models/user.model.js";
+import { expect, test } from "../../../src/fixtures/api.fixture.js";
+import type { UserPayload } from "../../../src/api/models/user.model.js";
 
 const testUser: UserPayload = {
   name: "John Doe",

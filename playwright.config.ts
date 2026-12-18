@@ -41,11 +41,18 @@ export default defineConfig({
       use: { ...devices["Desktop Safari"] },
     },
     {
-      name: "api",
-      testMatch: "**/api/**/*.spec.ts",
+      name: "api-external",
+      testMatch: [
+        "**/api/external/**/*.spec.ts",
+        "**/api/example.spec.ts",
+      ],
       use: {
         baseURL: environmentConfig.apiBaseUrl,
       },
+    },
+    {
+      name: "api-local",
+      testMatch: "**/api/local/**/*.spec.ts",
     },
   ],
 });
